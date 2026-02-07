@@ -1,0 +1,15 @@
+[package]
+name = "cookoff"
+version = "0.1.0"
+edition = "2021"
+description = "The Skibidi Chef Saga - a top-down cooking quest game"
+
+[dependencies]
+macroquad = "0.4"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3
+lto = true
